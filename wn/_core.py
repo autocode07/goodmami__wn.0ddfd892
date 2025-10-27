@@ -758,13 +758,11 @@ class Synset(_Relatable):
             self, other, simulate_root=simulate_root
         )
 
-    def common_hypernyms(
-            self, other: 'Synset', simulate_root: bool = False
-    ) -> List['Synset']:
+    def common_hypernyms(self, other: 'Synset', simulate_root: bool=False) ->List[
+        'Synset']:
         """Return the common hypernyms for the current and *other* synsets."""
-        return taxonomy.common_hypernyms(
-            self, other, simulate_root=simulate_root
-        )
+        """TODO: Implement this function"""
+        pass
 
     def lowest_common_hypernyms(
             self, other: 'Synset', simulate_root: bool = False
